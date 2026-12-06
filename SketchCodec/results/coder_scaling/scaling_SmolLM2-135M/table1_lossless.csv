@@ -1,0 +1,27 @@
+method,bpc,ratio_%
+xz,3.7808,47.2596
+gzip,3.6143,45.1785
+bzip2,3.6111,45.139
+zstd,3.5483,44.3543
+brotli,2.8055,35.0688
+simulcast L128 (beam),1.0569,13.2108
+simulcast L128 (mdl),1.0485,13.1067
+simulcast L96 (beam),1.0239,12.7989
+simulcast L96 (mdl),1.0184,12.7305
+simulcast L64 (beam),0.9976,12.4697
+simulcast L64 (mdl),0.9907,12.3837
+simulcast L32 (beam),0.98,12.2495
+simulcast L32 (mdl),0.9771,12.2141
+simulcast L16 (beam),0.9597,11.9967
+simulcast L16 (mdl),0.9587,11.9834
+SketchCodec L32 (beam),0.9312,11.6398
+SketchCodec L128 (beam),0.931,11.6379
+SketchCodec L64 (beam),0.9294,11.6173
+SketchCodec L16 (beam),0.9293,11.6159
+SketchCodec L32 (mdl),0.9289,11.6109
+SketchCodec L96 (beam),0.9283,11.6041
+SketchCodec L16 (mdl),0.9282,11.6024
+SketchCodec L128 (mdl),0.9281,11.6008
+SketchCodec L64 (mdl),0.9268,11.5853
+SketchCodec L96 (mdl),0.9255,11.5688
+lm_uncond,0.9239,11.5488
