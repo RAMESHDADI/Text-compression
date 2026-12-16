@@ -23,7 +23,8 @@ Every number in the revised manuscript can be traced to a file in `results/`, an
 | `results/human_eval_sheet_<dataset>.csv` | Blind rating sheet (50 documents per dataset). The key that maps items to systems is kept by the authors so that the sheet stays blind; it is available on request. |
 | `results/config.json` | Every setting of the run and the software versions. |
 | `data_ids/` | Row indices, into the Hugging Face splits, of every training, validation and test document used. |
-| `figures/` | Fig. 1 (pipeline) and Fig. 2 (validation curves). |
+| `figures/` | Fig. 1 (pipeline), Fig. 2 (validation curves) and Fig. 3 (CNN/DailyMail by article length). |
+| `analysis/further_analysis.py` | Section 5.7 of the manuscript: per-document wins and losses, Gigaword by source length and at equal output length (Table 9), CNN/DailyMail by article length and use of the lead (Fig. 3). Reads only `results/`. |
 
 ## Systems and data
 
