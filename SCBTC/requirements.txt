@@ -1,0 +1,13 @@
+torch>=2.1
+transformers>=4.56
+datasets>=2.19
+accelerate
+sentencepiece
+rouge_score
+nltk
+bert_score
+sentence-transformers
+numpy
+pandas
+pyarrow
+matplotlib

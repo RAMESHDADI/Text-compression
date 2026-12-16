@@ -1,0 +1,21 @@
+{
+ "train": {
+  "n": 20000,
+  "src_words": 31.3378,
+  "ref_words": 8.24225
+ },
+ "val": {
+  "n": 500,
+  "src_words": 31.584,
+  "ref_words": 8.056
+ },
+ "test": {
+  "n": 1931,
+  "src_words": 29.989124805800103,
+  "ref_words": 8.797514241325738,
+  "share_one_sentence": 0.9823925427239772,
+  "mean_sentences": 1.0207146556188504,
+  "mean_segments": 2.1791817711030554,
+  "share_one_segment": 0.2879337131020197
+ }
+}

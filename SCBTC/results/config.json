@@ -1,0 +1,135 @@
+{
+ "MODE": "FAST",
+ "DS": {
+  "gigaword": {
+   "n_train": 20000,
+   "n_val": 500,
+   "n_test": null,
+   "max_src": 128,
+   "max_tgt": 48,
+   "epochs": 4,
+   "bs": 32,
+   "accum": 1,
+   "gen": {
+    "num_beams": 4,
+    "max_new_tokens": 32,
+    "no_repeat_ngram_size": 3,
+    "length_penalty": 1.0,
+    "early_stopping": true
+   }
+  },
+  "cnn_dailymail": {
+   "n_train": 10000,
+   "n_val": 200,
+   "n_test": 1000,
+   "max_src": 512,
+   "max_tgt": 128,
+   "epochs": 3,
+   "bs": 16,
+   "accum": 2,
+   "gen": {
+    "num_beams": 4,
+    "max_new_tokens": 128,
+    "min_new_tokens": 30,
+    "no_repeat_ngram_size": 3,
+    "length_penalty": 2.0,
+    "early_stopping": true
+   }
+  }
+ },
+ "TRAIN": {
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "warmup": 0.05,
+  "clip": 1.0,
+  "patience": 2,
+  "val_greedy": true,
+  "log_every": 50
+ },
+ "SEEDS": [
+  42,
+  43,
+  44
+ ],
+ "SEED_PLAN": {
+  "gigaword": {
+   "t5": [
+    42,
+    43,
+    44
+   ],
+   "scbtc": [
+    42,
+    43,
+    44
+   ],
+   "scbtc_noPos": [
+    42,
+    43,
+    44
+   ],
+   "scbtc_noImp": [
+    42,
+    43,
+    44
+   ]
+  },
+  "cnn_dailymail": {
+   "t5": [
+    42,
+    43
+   ],
+   "scbtc": [
+    42,
+    43
+   ],
+   "scbtc_noPos": [
+    42
+   ],
+   "scbtc_noImp": []
+  }
+ },
+ "SPLIT_SEED": 42,
+ "VARIANTS": {
+  "t5": [
+   false,
+   false
+  ],
+  "scbtc": [
+   true,
+   true
+  ],
+  "scbtc_noPos": [
+   false,
+   true
+  ],
+  "scbtc_noImp": [
+   true,
+   false
+  ]
+ },
+ "BASE": "t5-small",
+ "BART_BASE": "facebook/bart-base",
+ "PUBLISHED": {
+  "gigaword": [
+   "google/pegasus-gigaword"
+  ],
+  "cnn_dailymail": []
+ },
+ "metrics": {
+  "bertscore": "roberta-large",
+  "sbert": "sentence-transformers/all-mpnet-base-v2",
+  "nli": "cross-encoder/nli-deberta-v3-base",
+  "segments": "sentence-transformers/all-MiniLM-L6-v2"
+ },
+ "LAT": {
+  "n_docs": 20,
+  "batch": 16
+ },
+ "versions": {
+  "torch": "2.11.0+cpu",
+  "transformers": "5.27.1",
+  "python": "3.13.18",
+  "gpu": "cpu"
+ }
+}

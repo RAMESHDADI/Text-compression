@@ -1,0 +1,47 @@
+[
+ {
+  "id": 1324,
+  "source": "sportswear maker adidas ag said wednesday its second-quarter net profit fell ## percent as currency effects and tough competition weighed on earnings , but hopes of an improvement over the rest of the year helped the company 's share price leap # percent .",
+  "reference": "adidas q# net falls ## pct ; shares up on h# hopes",
+  "t5_s42": "adidas ag shares jump # percent",
+  "scbtc_s42": "adidas ag says #q net profit falls ## percent",
+  "lead": "sportswear maker adidas ag said wednesday its second-quarter",
+  "pegasus-gigaword": "adidas s #q net profit falls ## percent to euro### million but shares rise # percent on hopes of better #nd-qtr results this"
+ },
+ {
+  "id": 1700,
+  "source": "olympic gold medalist laure manaudou has likely found a new coach -- her older brother .",
+  "reference": "manaudou s new swimming coach expected to be her older brother",
+  "t5_s42": "olympic gold medalist laure manaudou likely finds new coach",
+  "scbtc_s42": "olympic gold medalist laure manaudou likely to find new coach",
+  "lead": "olympic gold medalist laure manaudou has likely found",
+  "pegasus-gigaword": "laure manaudou s older brother likely to coach her at #### olympics ; UNK says he ll be her new coach"
+ },
+ {
+  "id": 961,
+  "source": "italy 's andrea gaudenzi , coming back from a shoulder injury , saturday reached the final of the generali open by outlasting spain 's francisco clavet in three sets .",
+  "reference": "gaudenzi on rise again reaches final of generali open",
+  "t5_s42": "gaudenzi reach generali open final",
+  "scbtc_s42": "gaudenzi reach final of generali open",
+  "lead": "italy 's andrea gaudenzi , coming back from",
+  "pegasus-gigaword": "gaudenzi beats clavet to reach final of generali open ; schiavone upsets nalbandian in straight sets"
+ },
+ {
+  "id": 1799,
+  "source": "china 's international travel agencies are making more profits as there are more chinese people going abroad and more overseas tourists coming to china , the china national tourism administration -lrb- cnta -rrb- said tuesday .",
+  "reference": "china 's international travel agencies gain more profits",
+  "t5_s42": "china's international travel agencies make more profits",
+  "scbtc_s42": "china's international travel agencies make more profits",
+  "lead": "china 's international travel agencies are making more",
+  "pegasus-gigaword": "china 's int l travel agencies make more profits as more chinese go abroad and more overseas tourists come to china with UNK UNK UNK"
+ },
+ {
+  "id": 870,
+  "source": "a controversial civilian nuclear energy deal between india and the united states cleared its first major hurdle tuesday , easily winning approval by a us congress committee .",
+  "reference": "us congress committee backs nuclear deal with india UNK UNK UNK UNK detail",
+  "t5_s42": "indian nuclear deal clears first major hurdle",
+  "scbtc_s42": "india u.s. nuclear deal clears first major hurdle",
+  "lead": "a controversial civilian nuclear energy deal between india",
+  "pegasus-gigaword": "indian-us nuclear deal clears first hurdle in us congress ; deal to go to bush for final ok ; deal to be signed next month"
+ }
+]
